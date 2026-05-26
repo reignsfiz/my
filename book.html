@@ -117,24 +117,24 @@
             </div>
 
             <div class="col-md-4">
-                <form action="">
-                    <form action="">
-                        <input type="text" placeholder="Your Names" class="form-control"><br>
-                        <input type="email" placeholder="Your Email" class="form-control"><br>
-                        <input type="tel" placeholder="Your Tel" class="form-control"><br>
-                        <label for="">Your DOB</label>
-                        <input type="date" class="form-control"><br>
-
-                        <label for="">Gender</label><br>
-                        <input type="radio" name="x">Male
-                        <input type="radio" name="x">Female
-                        <br><br>
-                        <input type="checkbox">Agree terms and conditions <br>
-                        <br>
-                        <input type="submit" value="Book This Tour" class="btn btn-dark">
-                       
-                    </form>
-                </form>
+              <form action="signup.php" method="POST">
+    <input type="text" name="name" placeholder="Your Names" class="form-control" required><br>
+    <input type="email" name="email" placeholder="Your Email" class="form-control" required><br>
+    <input type="tel" name="tel" placeholder="Your Tel" class="form-control" required><br>
+    
+    <label for="dob">Your DOB</label>
+    <input type="date" name="dob" id="dob" class="form-control" required><br>
+    
+    <label for="gender">Gender</label><br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female" required> Female
+    <br><br>
+    
+    <input type="checkbox" name="terms" required> Agree terms and conditions <br>
+    <br>
+    
+    <input type="submit" value="Sign in" class="btn btn-dark">
+</form>
 
             </div>
             
